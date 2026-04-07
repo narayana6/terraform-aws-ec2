@@ -13,3 +13,6 @@
 * public_ip: outputs the public IP of the instance created.
 * private_ip: outputs the private IP of the instance created.
 * instance_id: outputs the instance ID created.
+
+
+![Architecture Diagram](./modules.png)
